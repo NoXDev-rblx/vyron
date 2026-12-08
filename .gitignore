@@ -1,0 +1,18 @@
+# build artifacts
+vyron
+vyron.exe
+vyron_asan
+*.o
+*.a
+compiler/src/runtime_embed.h
+
+# compiled Vyron binaries
+*.vex
+
+# native backend intermediates
+.vyron-build/
+
+# editor
+.vscode/
+.idea/
+*.swp
